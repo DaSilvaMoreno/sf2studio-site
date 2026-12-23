@@ -1,0 +1,48 @@
+expr|7|Expressão|Expressão|Controla outro pedal com o pé
+looper|7|Looper|Looper|Grava e repete trechos (60 s)
+metronome|7|Metrônomo|Metro|Clique no tempo, com acento e tap
+drums|7|Bateria|Drums|Bateria eletrônica: rock, funk, samba, bossa, baião...
+gate|0|Noise Gate|Gate|Corta o chiado entre as notas
+comp|0|Compressor|Comp|Iguala o volume, mais sustain
+limiter|0|Limiter|Limiter|Segura os picos de volume
+swell|0|Swell|Swell|Ataque em volume, efeito de violino
+volume|0|Volume|Volume|Pedal de volume
+wah|2|Wah|Wah|Wah de pedal ou automático
+envfilter|2|Filtro Envelope|Envelope|Filtro que segue a palheta (funk)
+octaver|6|Oitavador|Oitavador|Oitava abaixo e acima
+pitch|6|Pitch Shifter|Pitch|Muda o tom / whammy
+harmonizer|6|Harmonizador|Harmony|Vozes em intervalos (terças, quintas)
+detune|6|Detune|Detune|Dobra levemente desafinada
+basssynth|6|Synth de Baixo|Bass Synth|Synth de baixo (sub e filtro)
+boost|1|Boost|Boost|Mais volume e brilho, limpo
+overdrive|1|Overdrive|Drive|Saturação suave de válvula
+distortion|1|Distorção|Distorção|Distorção rock
+metal|1|Metal|Metal|Alto ganho com médios cavados
+fuzz|1|Fuzz|Fuzz|Fuzz clássico, grosso
+octfuzz|1|Fuzz Oitava|Oct Fuzz|Fuzz com oitava acima
+lofi|1|Lo-Fi|Lo-Fi|Bitcrusher e taxa reduzida
+amp|5|Amplificador|Amp Limpo|Simulador de amplificador
+cab|5|Caixa|Cab 1x12|Caixa / resposta de falante
+combo|5|Combo|Blues 1x12|Amplificador com falante: guitarra, baixo e violão
+cuboguitarra|5|Cubo de guitarra|Limpo 2x12|Cubo de guitarra: limpo ao metal, reverb e tremolo
+cubobaixo|5|Cubo de baixo|Valvulado 1x15|Cubo de baixo: 1x15, 2x10, 4x10, 8x10, com compressor
+basspreamp|5|Preamp de Baixo|Bass DI|Pré de baixo com DI
+acoustic|5|Simulador de Violão|Acoustic|Faz a guitarra soar como violão
+acpreamp|5|Preamp de Violão|Acoustic Pre|Pré para violão (anti-microfonia)
+eq|2|Equalizador|Graphic EQ|EQ gráfico de bandas
+parameq|2|EQ Paramétrico|Para EQ|EQ paramétrico de precisão
+chorus|3|Chorus|Chorus|Dobra com modulação
+flanger|3|Flanger|Flanger|Jato / varredura metálica
+phaser|3|Phaser|Phaser|Varredura de fase
+univibe|3|Uni-Vibe|Vibe|Pulsação líquida, anos 60
+vibrato|3|Vibrato|Vibrato|Variação de afinação
+rotary|3|Rotativo|Rotary|Caixa rotativa lenta/rápida
+tremolo|3|Tremolo|Tremolo|Variação de volume
+slicer|3|Slicer|Slicer|Picota o som no ritmo
+ring|3|Ring Mod|Ring Mod|Modulador em anel, metálico
+delay|4|Delay|Tape Echo|Eco digital, analógico ou fita
+reverse|4|Delay Reverso|Reverse|Eco ao contrário
+reverb|4|Reverb|Reverb|Sala, hall ou placa
+spring|4|Reverb de Mola|Spring|Mola de amplificador
+shimmer|4|Shimmer|Shimmer|Reverb com oitava, etéreo
+freeze|4|Freeze|Freeze|Congela o som num pad
