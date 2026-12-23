@@ -27,8 +27,13 @@
 <div class="texto"><h1>A banda inteira tocando com você</h1>
 <div><p>O Trakvion toca click, guia e todas as faixas da música em sincronia, no culto, no show ou no ensaio.</p>
 <div class="acoes"><a class="bt cheio" href="#baixar">Baixar grátis</a><a class="bt" href="https://github.com/DaSilvaMoreno/trakvion-app">Ver o código</a></div></div></div>
-<div class="musica"><div class="visor" aria-live="polite"><b id="parte">Verso 1</b><span id="aviso">Clique numa parte da música: o salto acontece no fim do compasso.</span></div>
-<div class="pistas" id="pistas"><div class="partes" id="partes"></div><div id="agulha"></div></div></div>
+<p class="dica dica-t" id="aviso">Mexa no painel: toque numa seção para saltar, suba os faders, use solo e mudo. É uma demonstração sem som.</p>
+<div class="app" role="group" aria-label="Demonstração do painel do Trakvion">
+<div class="transp"><div class="bpm"><b>72</b><small>4/4</small></div><button type="button" id="menos" aria-label="Baixar o tom">−</button><div><b id="tom">+2</b><small>Tom</small></div><button type="button" id="mais" aria-label="Subir o tom">+</button><div class="tempo"><b id="tempo">0:21,8</b><small><span id="parte">Verso 1</span> / 3:20,0</small></div>
+<button type="button" class="gr" id="volta" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" fill="#ee7036"><path d="M5 5h3v14H5zM19 5v14L9 12z"/></svg></button><button type="button" class="gr" id="toca" aria-label="Pausar"><svg viewBox="0 0 24 24" fill="#fff"><path/></svg></button><button type="button" class="gr fade" id="fade" aria-label="Fade de saída"><svg viewBox="0 0 24 24" fill="#e8c12e"><path d="M4 5v14h16z"/></svg></button></div>
+<div class="set"><span><i style="background:radial-gradient(circle at 64% 10%,#ffc861 0 26%,transparent 27%),linear-gradient(120deg,#f0764a,#d63f62 60%,#7c3a6a)"></i>Faróis de Setembro</span><span><i style="background:radial-gradient(circle at 50% -20%,transparent 0 52%,#a9d8e8 53% 56%,transparent 57%),linear-gradient(160deg,#17608f,#2c8fae)"></i>Ponte de Vidro</span><span><i style="background:linear-gradient(#27403a,#42602c)"></i>Céu de Lona</span></div>
+<div class="onda" id="onda"><canvas aria-hidden="true"></canvas><div id="agulha"></div></div>
+<div class="mesa" id="mesa"></div></div>
 </section>
 <section class="faixa noite" id="recursos"><div>
 <h2>Do ensaio ao último refrão</h2>

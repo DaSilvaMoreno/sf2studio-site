@@ -99,20 +99,55 @@ footer a { display: inline-block; padding: 6px 0; }
 .dica { font-size: 16px !important; font-weight: 600; margin-top: 4px; max-width: none; }
 @media (max-width: 620px) { .extra { display: none !important; } }
 
-/* Trakvion: mapa da música */
-.musica { max-width: 1240px; margin: clamp(28px, 4vw, 52px) auto 0; background: var(--noite); color: #eef4f5; border-radius: 16px 16px 0 0; padding: clamp(14px, 2vw, 26px) clamp(14px, 2vw, 26px) 0; }
-.visor { display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; min-height: 40px; }
-.visor b { font: 800 clamp(24px, 3vw, 34px)/1 "Sofia Sans Condensed", sans-serif; }
-.visor span { color: #b6c5ca; }
-.pistas { position: relative; margin-top: 14px; display: grid; gap: 5px; }
-.partes { display: flex; gap: 4px; }
-.partes button { flex: var(--n) 1 0; min-height: 48px; border: 0; border-radius: 8px; font: 700 16px "Sofia Sans", sans-serif; color: #0c1214; background: var(--p); cursor: pointer; padding: 0 2px; overflow: hidden; }
-.partes button[data-fila] { box-shadow: inset 0 0 0 4px #fff; }
-.pista { position: relative; height: clamp(24px, 3.2vw, 38px); }
-.pista svg { width: 100%; height: 100%; display: block; }
-.pista span { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); font-size: 14px; font-weight: 700; background: var(--noite); padding: 0 8px; border-radius: 6px; }
-#agulha { position: absolute; top: 0; bottom: 0; left: 0; width: 3px; background: #fff; pointer-events: none; }
-@media (max-width: 620px) { .partes button { font-size: 13px; } }
+/* Trakvion: o painel principal do app */
+.dica-t { max-width: 1240px; margin: clamp(28px, 4vw, 48px) auto 10px; }
+.app { max-width: 1240px; margin-inline: auto; background: #050505; color: #fff; border: 8px solid #0b0f0d; border-bottom: 0; border-radius: 26px 26px 0 0; padding: 10px 10px 0; display: grid; gap: 8px; font-size: 15px; }
+.app button { font: 700 15px "Sofia Sans", sans-serif; color: #cfcfcf; background: #1c1c1c; border: 0; border-radius: 6px; cursor: pointer; padding: 0; }
+.app button:hover { background: #292929; }
+.app :focus-visible { outline-color: #55dda0; }
+.app > div { background: #0d0d0d; border: 1px solid #1f1f1f; border-radius: 9px; }
+.transp { display: flex; gap: 6px; padding: 6px; align-items: stretch; min-height: 60px; }
+.transp > div { background: #111; border-radius: 6px; padding: 4px 12px; display: grid; align-content: center; text-align: center; line-height: 1.25; }
+.transp small { color: #b0b0b0; font-size: 13px; }
+.transp b { font-size: 19px; font-variant-numeric: tabular-nums; }
+.transp .tempo { text-align: left; width: 158px; }
+.transp .tempo b { font-size: 23px; }
+.transp #tom { color: #55dda0; }
+.transp button { min-width: 46px; font-size: 22px; }
+.transp .gr { flex: 1; max-width: 150px; }
+.transp #volta { margin-left: auto; }
+.transp svg { width: 22px; height: 22px; display: block; margin: auto; }
+.set { display: flex; gap: 14px; padding: 10px; }
+.set > span { width: 170px; font-weight: 700; font-size: 15px; }
+.set i { display: block; height: 42px; border-radius: 5px; margin-bottom: 5px; }
+.set > span:first-child { color: #55dda0; } .set > span:first-child i { box-shadow: 0 0 0 2px #55dda0; }
+.onda { position: relative; display: flex; height: clamp(104px, 11vw, 138px); overflow: hidden; }
+.onda canvas { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.onda button { position: relative; flex: var(--n) 1 0; background: color-mix(in srgb, var(--p) 24%, #0d0d0d); border-radius: 0; text-align: left; border-left: 1px solid rgb(255 255 255 / .18); }
+.onda button:hover { background: color-mix(in srgb, var(--p) 42%, #0d0d0d); }
+.onda button span { position: absolute; top: 7px; left: 4px; min-width: 28px; height: 28px; padding: 0 5px; border-radius: 14px; background: var(--p); color: #050505; font-size: 14px; display: grid; place-items: center; }
+.onda [data-fila] span { box-shadow: 0 0 0 3px #fff; }
+#agulha { position: absolute; z-index: 3; top: 0; bottom: 0; width: 3px; margin-left: -1px; background: #fff; pointer-events: none; }
+.mesa { display: flex; padding: 12px 10px 14px; gap: clamp(4px, 1.4vw, 18px); border-radius: 9px 9px 0 0 !important; border-bottom: 0 !important; }
+.canal { flex: 1; max-width: 118px; display: grid; gap: 7px; justify-items: center; }
+.canal.master { margin-left: auto; align-content: end; }
+.canal .sm { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 100%; max-width: 92px; }
+.canal .sm button { height: 38px; }
+.canal .sm [aria-pressed=true][data-s] { background: #d9b648; color: #050505; }
+.canal .sm [aria-pressed=true][data-m] { background: #c9564f; color: #050505; }
+.canal .tm { width: 100%; max-width: 92px; height: 26px; font-size: 13px; }
+.canal .tm[aria-pressed=true] { background: #ee7036; color: #050505; }
+.canal output { color: #55dda0; font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fader { position: relative; display: flex; gap: 10px; height: clamp(150px, 17vw, 205px); }
+.fader input { appearance: none; -webkit-appearance: none; writing-mode: vertical-lr; direction: rtl; width: 48px; height: 100%; margin: 0; cursor: grab; background: linear-gradient(#2b2b2b, #2b2b2b) center / 4px 100% no-repeat, repeating-linear-gradient(#2b2b2b 0 1px, transparent 1px 18px) center / 26px 100% no-repeat; }
+.fader input::-webkit-slider-thumb { -webkit-appearance: none; width: 48px; height: 28px; border-radius: 4px; border: 0; background: linear-gradient(#2e2e2e 12px, #55dda0 12px 15px, #2e2e2e 15px); box-shadow: 0 2px 5px #000; }
+.fader input::-moz-range-thumb { width: 48px; height: 28px; border-radius: 4px; border: 0; background: linear-gradient(#2e2e2e 12px, #55dda0 12px 15px, #2e2e2e 15px); }
+.fader input::-moz-range-track { background: none; }
+.med { width: 9px; height: 100%; border-radius: 3px; background: #1c1c1c; overflow: hidden; }
+.med i { display: block; height: 100%; background: linear-gradient(#e5534b 0 7%, #e8c12e 7% 22%, #55dda0 22%); clip-path: inset(100% 0 0 0); }
+.canal > b { font-size: 15px; }
+@media (max-width: 900px) { .set, .canal.some, .transp .bpm { display: none; } .transp .gr { max-width: none; } }
+@media (max-width: 560px) { .app { border-width: 5px; padding: 6px 6px 0; border-radius: 20px 20px 0 0; } .transp .fade, .canal.master { display: none; } .transp .tempo { width: 122px; padding: 4px 8px; } .transp .tempo b { font-size: 19px; } .transp > div { padding: 4px 6px; } .transp button { min-width: 38px; } .fader { gap: 3px; } .fader input { width: 40px; } .onda button span { min-width: 20px; height: 22px; font-size: 13px; padding: 0 3px; left: 1px; } .canal .sm { gap: 3px; } .canal .tm, .canal output { font-size: 13px; } }
 
 /* Pedaleira: pedais na abertura e catálogo */
 .fila { max-width: 1320px; margin: clamp(24px, 3vw, 40px) auto 0; display: flex; justify-content: center; gap: clamp(4px, 1.2vw, 18px); height: clamp(230px, 31vw, 400px); }
