@@ -47,12 +47,12 @@ ${corpo}
 // ---------------- SF2 Studio ----------------
 pagina({
   id: 'sf2', titulo: 'SF2 Studio Workstation: teclado ao vivo no computador', icone: 'icone.png', capa: 'sf2/sf2.webp',
-  desc: 'Workstation para teclado ao vivo no Windows e no Mac: timbres SF2 em camadas, pads, sintetizador de leads, efeitos e cenas. Programa próprio, VST3 e AU.',
+  desc: 'Workstation para teclado ao vivo no Windows e no Android, grátis e de código aberto: timbres SF2 em camadas, pads, sintetizador de leads, efeitos e cenas. Programa próprio, VST3 e AU.',
   secoes: [['recursos', 'Recursos'], ['perguntas', 'Perguntas'], ['baixar', 'Baixar']],
   corpo: `<section class="abre">
 <div class="texto"><h1>Seu teclado ao vivo no computador</h1>
 <div><p>Piano, cordas, pads, leads e bateria numa tela feita para o palco. Funciona sozinho ou como plugin no seu DAW.</p>
-<div class="acoes"><a class="bt cheio" href="#baixar">Baixar</a><a class="bt" href="#recursos">Ver as telas</a></div></div></div>
+<div class="acoes"><a class="bt cheio" href="#baixar">Baixar grátis</a><a class="bt" href="${gh}/sf2studio-app">Ver o código</a></div></div></div>
 <div class="palco"><p class="dica">Toque nas teclas e veja as frequências. É uma demonstração do navegador, o som do programa é outro.</p>
 <canvas id="raios" aria-hidden="true"></canvas><div class="teclas" id="teclas" role="group" aria-label="Teclado de demonstração"></div></div>
 </section>
@@ -72,12 +72,14 @@ ${recursos([
 <div><h3>Pedais e controles</h3><p>Sustain, expressão e MIDI Learn: gire um botão do teclado e ele passa a comandar a tela.</p></div>
 <div><h3>Sem internet</h3><p>Depois de instalado, funciona totalmente offline.</p></div>
 </div></div></section>
-<section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar</h2><p class="nota">A nova versão será gratuita e de código aberto. Ela sai em breve na página de download do GitHub.</p></div>
+<section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar grátis</h2><p class="nota">Versão 1.5.3, em teste e de código aberto. Encontrou um problema? Conte no GitHub.</p></div>
 <div><div class="linhas">
-${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa e VST3', '<em>Em breve</em>')}
+${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa e VST3. 42 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
+${linha('Android', 'Android 8.0 ou mais novo. 49 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
 ${linha('Mac', 'macOS 11 ou mais novo, Intel e Apple Silicon. Programa, VST3 e AU', '<em>Em breve</em>')}
-</div><div class="acoes"><a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Acompanhar no GitHub</a></div></div></div></section>
+</div></div></div></section>
 ${faq([
+  ['Como instalo no Android?', 'Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.'],
   ['Funciona em quais DAWs?', 'Como VST3: REAPER, Ableton Live 11 ou mais novo, FL Studio, Cubase, Studio One, Bitwig e outros. No Mac também como AU, no Logic Pro e no GarageBand. E há o programa próprio, sem DAW nenhum.'],
   ['Como conecto um teclado Bluetooth?', 'No programa: Opções, Teclado MIDI, Bluetooth, buscar e conectar. No plugin dentro do DAW, conecte pelo sistema e escolha o teclado como entrada MIDI da trilha.'],
   ['O Windows ou o Mac avisa que o programa é desconhecido. E agora?', 'No Windows, clique em Mais informações e depois em Executar assim mesmo. No Mac, clique com o botão direito no arquivo e escolha Abrir.'],
@@ -119,10 +121,12 @@ ${recursos([
 <div><div class="linhas">
 ${linha('Mac com Apple Silicon', `M1 ou mais novo. ${mac}. 254 MB`, `<a class="bt cheio" href="${gh}/downloads#trakvion">Baixar no GitHub</a>`)}
 ${linha('Mac com Intel', `Versão em teste. ${mac}. 257 MB`, `<a class="bt cheio" href="${gh}/downloads#trakvion">Baixar no GitHub</a>`)}
-${linha('Windows', 'Windows 10 ou 11, 64 bits', '<em>Em breve</em>')}
-${linha('Android', 'Android 8.0 ou mais novo', '<em>Em breve</em>')}
+${linha('Windows', 'Versão em teste. Windows 10 ou 11, 64 bits. 257 MB', `<a class="bt cheio" href="${gh}/downloads#trakvion">Baixar no GitHub</a>`)}
+${linha('Android', 'Versão em teste. Android 8.0 ou mais novo. 287 MB', `<a class="bt cheio" href="${gh}/downloads#trakvion">Baixar no GitHub</a>`)}
 </div></div></div></section>
 ${faq([
+  ['Como instalo no Android?', 'Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.'],
+  ['O Windows avisa que o programa é desconhecido. E agora?', 'Clique em Mais informações e depois em Executar assim mesmo.'],
   ['Precisa de internet?', 'Não. Tudo roda no próprio aparelho, inclusive a IA.'],
   ['O que a IA faz?', 'Separa a música em bateria, baixo, vozes e outros, e analisa BPM, compasso e partes. Você revisa antes de aplicar. No Mac, precisa do macOS 13.4 ou mais novo.'],
   ['Como funciona a leitura da voz guia?', 'Se a sua multitrack tem uma faixa que anuncia as partes, o Trakvion ouve essa faixa e sugere as seções. Você confere e aplica com um clique.'],
@@ -144,7 +148,7 @@ pagina({
   corpo: `<section class="abre">
 <div class="texto"><h1>${pedais.length} pedais e um cabo só</h1>
 <div><p>Uma pedaleira completa para guitarra, baixo e violão, no computador, no celular ou dentro do seu DAW. Grátis e de código aberto.</p>
-<div class="acoes"><a class="bt cheio" href="#baixar">Baixar</a><a class="bt" href="${gh}/pedaleira">Ver o código</a></div></div></div>
+<div class="acoes"><a class="bt cheio" href="#baixar">Baixar grátis</a><a class="bt" href="${gh}/pedaleira">Ver o código</a></div></div></div>
 <div class="fila" role="group" aria-label="Pedais: clique para ligar e desligar">${frente.map(id => `<button type="button" aria-pressed="true" aria-label="${nomeDe(id)}"><img src="img/pedaleira/pedais/${id}.webp" alt="" width="300" height="442"></button>`).join('')}</div>
 </section>
 <section class="faixa noite" id="recursos"><div>
@@ -162,13 +166,13 @@ ${recursos([
 <div class="filtros" id="filtros" role="group" aria-label="Filtrar pedais"><button type="button" data-c="" aria-pressed="true">Todos</button>${ordem.map(c => `<button type="button" data-c="${c}" aria-pressed="false">${cats[c]}</button>`).join('')}</div>
 <ul class="pedais" id="lista">${pedais.map(p => `<li data-c="${p.c}"><img src="img/pedaleira/pedais/${p.id}.webp" alt="" width="300" height="442" loading="lazy"><b>${p.nome}</b><span>${p.d}</span></li>`).join('')}</ul>
 </div></section>
-<section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar</h2><p class="nota">Os instaladores estão em teste. O código já está aberto, e você pode compilar hoje.</p></div>
+<section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar grátis</h2><p class="nota">Versão 0.1.0, em teste e de código aberto. O app abre no mudo: comece com o volume baixo.</p></div>
 <div><div class="linhas">
-${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa', '<em>Em breve</em>')}
-${linha('Plugin VST3', 'Para REAPER e outros DAWs no Windows', '<em>Em breve</em>')}
-${linha('Android', 'Celular ou tablet, com interface de áudio USB', '<em>Em breve</em>')}
-</div><div class="acoes"><a class="bt cheio" href="${gh}/downloads#pedaleira">Acompanhar no GitHub</a><a class="bt" href="${gh}/pedaleira">Ver o código</a></div></div></div></section>
+${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa e plugin VST3 no mesmo arquivo. 9 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
+${linha('Android', 'Android 8.0 ou mais novo, 64 bits, com interface de áudio USB. 17 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
+</div></div></div></section>
 ${faq([
+  ['Como instalo no Android?', 'Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.'],
   ['Preciso de uma interface de áudio?', 'Sim, para ligar o instrumento com qualidade. No Windows, use o driver ASIO da interface, se ela tiver. No celular, use uma interface USB e fone de ouvido.'],
   ['Tem atraso no som?', 'Depende do aparelho e da interface. No computador, um driver ASIO costuma dar o menor atraso. Em alguns celulares o atraso é alto demais para tocar ao vivo.'],
   ['Abri o app e não sai som. O que faço?', 'O app abre no mudo, para proteger seus ouvidos. Comece com o volume baixo e clique em MUDO para liberar o som.'],
