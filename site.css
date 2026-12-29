@@ -164,3 +164,13 @@ footer a { display: inline-block; padding: 6px 0; }
 .pedais b { display: block; margin-top: 10px; font-size: 18px; line-height: 1.2; }
 .pedais span { color: var(--cinza); font-size: 15px; line-height: 1.35; display: block; margin-top: 3px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* Sugestões */
+.sugerir { display: grid; gap: 8px; justify-items: start; }
+.sugerir label { font-weight: 700; font-size: 19px; }
+.sugerir textarea, .sugerir input:not(.isca) { width: 100%; font: inherit; color: var(--tinta); background: #fff; border: 2px solid var(--tinta); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; }
+.sugerir textarea { resize: vertical; min-height: 130px; }
+.sugerir .nota { margin: -12px 0 14px; }
+.sugerir button[disabled] { opacity: .6; cursor: wait; }
+.sugerir .retorno { font-weight: 700; min-height: 1.55em; }
+.isca { position: absolute; left: -9999px; }

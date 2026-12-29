@@ -20,7 +20,7 @@
 <body class="sf2">
 <header class="topo"><div>
 <nav class="apps" aria-label="Programas"><a href="index.html" aria-current="page">SF2 Studio</a><a href="trakvion.html">Trakvion</a><a href="pedaleira.html">Pedaleira</a></nav>
-<nav class="secoes" aria-label="Nesta página"><a href="#recursos">Recursos</a><a href="#perguntas">Perguntas</a><a href="#baixar">Baixar</a></nav>
+<nav class="secoes" aria-label="Nesta página"><a href="#recursos">Recursos</a><a href="#perguntas">Perguntas</a><a href="#sugestoes">Sugestões</a><a href="#baixar">Baixar</a></nav>
 </div></header>
 <main>
 <section class="abre">
@@ -51,6 +51,13 @@
 <div class="linha"><div><strong>Mac</strong><span>macOS 11 ou mais novo, Intel e Apple Silicon. Programa, VST3 e AU</span></div><em>Em breve</em></div>
 </div></div></div></section>
 <section class="faixa" id="perguntas"><div class="perguntas"><h2>Perguntas</h2><div><details><summary>Como instalo no Android?</summary><p>Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.</p></details><details><summary>Funciona em quais DAWs?</summary><p>Como VST3: REAPER, Ableton Live 11 ou mais novo, FL Studio, Cubase, Studio One, Bitwig e outros. No Mac também como AU, no Logic Pro e no GarageBand. E há o programa próprio, sem DAW nenhum.</p></details><details><summary>Como conecto um teclado Bluetooth?</summary><p>No programa: Opções, Teclado MIDI, Bluetooth, buscar e conectar. No plugin dentro do DAW, conecte pelo sistema e escolha o teclado como entrada MIDI da trilha.</p></details><details><summary>O Windows ou o Mac avisa que o programa é desconhecido. E agora?</summary><p>No Windows, clique em Mais informações e depois em Executar assim mesmo. No Mac, clique com o botão direito no arquivo e escolha Abrir.</p></details></div></div></section>
+<section class="faixa cor" id="sugestoes"><div class="baixar"><div><h2>Mande sua sugestão</h2><p class="nota">Eu leio todas as mensagens. As sugestões que fizerem sentido para o SF2 Studio serão analisadas e podem entrar nas próximas versões.</p></div>
+<form class="sugerir" data-app="sf2" data-servidor="https://sugestoes-apps.aulascommatheus.workers.dev/enviar">
+<label for="sg-texto">O que você gostaria de ver no SF2 Studio?</label><textarea id="sg-texto" rows="6" minlength="5" maxlength="1000" required></textarea>
+<label for="sg-contato">Seu @ ou e-mail (opcional)</label><input id="sg-contato" maxlength="120" autocomplete="email" aria-describedby="sg-nota"><p class="nota" id="sg-nota">Só para eu responder você, se precisar. Não aparece no site.</p>
+<input class="isca" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="bt cheio" type="submit">Enviar sugestão</button><p class="retorno" role="status"></p>
+<noscript><p>Para enviar por aqui, ative o JavaScript. Ou escreva para theusmoreno.mmds2@gmail.com.</p></noscript></form></div></section>
 </main>
 <footer><div><span>© 2026 SF2 Studio</span><span>Contato: <a href="mailto:theusmoreno.mmds2@gmail.com">theusmoreno.mmds2@gmail.com</a></span><a href="https://github.com/DaSilvaMoreno">Projetos no GitHub</a><a href="https://docs.google.com/document/d/e/2PACX-1vSKjKso35f7FE-5UIubAALPqOLhEGayOTr3IAtdjqeA3BzhM5tmn2qZ8tKUQCo55UnMN2VD4hKN1FM0/pub">Política de privacidade</a></div></footer>
 <script src="site.js"></script><script src="teclado.js"></script>

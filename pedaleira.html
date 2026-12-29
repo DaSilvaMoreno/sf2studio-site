@@ -20,7 +20,7 @@
 <body class="pedaleira">
 <header class="topo"><div>
 <nav class="apps" aria-label="Programas"><a href="index.html">SF2 Studio</a><a href="trakvion.html">Trakvion</a><a href="pedaleira.html" aria-current="page">Pedaleira</a></nav>
-<nav class="secoes" aria-label="Nesta página"><a href="#recursos">Recursos</a><a href="#pedais">Pedais</a><a href="#perguntas">Perguntas</a><a href="#baixar">Baixar</a></nav>
+<nav class="secoes" aria-label="Nesta página"><a href="#recursos">Recursos</a><a href="#pedais">Pedais</a><a href="#perguntas">Perguntas</a><a href="#sugestoes">Sugestões</a><a href="#baixar">Baixar</a></nav>
 </div></header>
 <main>
 <section class="abre">
@@ -48,6 +48,13 @@
 <div class="linha"><div><strong>Android</strong><span>Android 8.0 ou mais novo, 64 bits, com interface de áudio USB. 17 MB</span></div><a class="bt cheio" href="https://github.com/DaSilvaMoreno/downloads#pedaleira">Baixar no GitHub</a></div>
 </div></div></div></section>
 <section class="faixa" id="perguntas"><div class="perguntas"><h2>Perguntas</h2><div><details><summary>Como instalo no Android?</summary><p>Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.</p></details><details><summary>Preciso de uma interface de áudio?</summary><p>Sim, para ligar o instrumento com qualidade. No Windows, use o driver ASIO da interface, se ela tiver. No celular, use uma interface USB e fone de ouvido.</p></details><details><summary>Tem atraso no som?</summary><p>Depende do aparelho e da interface. No computador, um driver ASIO costuma dar o menor atraso. Em alguns celulares o atraso é alto demais para tocar ao vivo.</p></details><details><summary>Abri o app e não sai som. O que faço?</summary><p>O app abre no mudo, para proteger seus ouvidos. Comece com o volume baixo e clique em MUDO para liberar o som.</p></details><details><summary>Vai ter versão para iPhone?</summary><p>O projeto já está preparado, mas ainda não foi compilado nem testado.</p></details><details><summary>Posso ajudar?</summary><p>Pode. Abra uma issue ou mande um pull request no <a href="https://github.com/DaSilvaMoreno/pedaleira">GitHub</a>.</p></details></div></div></section>
+<section class="faixa cor" id="sugestoes"><div class="baixar"><div><h2>Mande sua sugestão</h2><p class="nota">Eu leio todas as mensagens. As sugestões que fizerem sentido para a Pedaleira serão analisadas e podem entrar nas próximas versões.</p></div>
+<form class="sugerir" data-app="pedaleira" data-servidor="https://sugestoes-apps.aulascommatheus.workers.dev/enviar">
+<label for="sg-texto">O que você gostaria de ver na Pedaleira?</label><textarea id="sg-texto" rows="6" minlength="5" maxlength="1000" required></textarea>
+<label for="sg-contato">Seu @ ou e-mail (opcional)</label><input id="sg-contato" maxlength="120" autocomplete="email" aria-describedby="sg-nota"><p class="nota" id="sg-nota">Só para eu responder você, se precisar. Não aparece no site.</p>
+<input class="isca" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="bt cheio" type="submit">Enviar sugestão</button><p class="retorno" role="status"></p>
+<noscript><p>Para enviar por aqui, ative o JavaScript. Ou escreva para theusmoreno.mmds2@gmail.com.</p></noscript></form></div></section>
 </main>
 <footer><div><span>© 2026 Pedaleira</span><span>Contato: <a href="mailto:theusmoreno.mmds2@gmail.com">theusmoreno.mmds2@gmail.com</a></span><a href="https://github.com/DaSilvaMoreno">Projetos no GitHub</a></div></footer>
 <script src="site.js"></script><script src="pedais.js"></script>

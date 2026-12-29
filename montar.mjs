@@ -8,6 +8,15 @@ const recursos = l => l.map((r, i) => recurso(...r, i)).join('\n')
 const linha = (nome, req, acao) => `<div class="linha"><div><strong>${nome}</strong><span>${req}</span></div>${acao}</div>`
 const faq = l => `<section class="faixa" id="perguntas"><div class="perguntas"><h2>Perguntas</h2><div>${l.map(([q, r]) => `<details><summary>${q}</summary><p>${r}</p></details>`).join('')}</div></div></section>`
 
+const servidor = process.env.SUGESTOES || 'https://sugestoes-apps.aulascommatheus.workers.dev/enviar'
+const sugestoes = ([id, nome], f = id === 'pedaleira') => `<section class="faixa cor" id="sugestoes"><div class="baixar"><div><h2>Mande sua sugestão</h2><p class="nota">Eu leio todas as mensagens. As sugestões que fizerem sentido para ${f ? "a" : "o"} ${nome} serão analisadas e podem entrar nas próximas versões.</p></div>
+<form class="sugerir" data-app="${id}" data-servidor="${servidor}">
+<label for="sg-texto">O que você gostaria de ver ${f ? "na" : "no"} ${nome}?</label><textarea id="sg-texto" rows="6" minlength="5" maxlength="1000" required></textarea>
+<label for="sg-contato">Seu @ ou e-mail (opcional)</label><input id="sg-contato" maxlength="120" autocomplete="email" aria-describedby="sg-nota"><p class="nota" id="sg-nota">Só para eu responder você, se precisar. Não aparece no site.</p>
+<input class="isca" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="bt cheio" type="submit">Enviar sugestão</button><p class="retorno" role="status"></p>
+<noscript><p>Para enviar por aqui, ative o JavaScript. Ou escreva para ${email}.</p></noscript></form></div></section>`
+
 function pagina({ id, titulo, desc, icone, capa, secoes, corpo, script = '', rodape = '' }) {
   const app = apps.find(a => a[0] === id)
   fs.writeFileSync(app[2], `<!doctype html>
@@ -36,6 +45,7 @@ function pagina({ id, titulo, desc, icone, capa, secoes, corpo, script = '', rod
 </div></header>
 <main>
 ${corpo}
+${sugestoes(app)}
 </main>
 <footer><div><span>© 2026 ${app[1]}</span><span>Contato: <a href="mailto:${email}">${email}</a></span><a href="${gh}">Projetos no GitHub</a>${rodape}</div></footer>
 <script src="site.js"></script>${script}
@@ -48,7 +58,7 @@ ${corpo}
 pagina({
   id: 'sf2', titulo: 'SF2 Studio Workstation: teclado ao vivo no computador', icone: 'icone.png', capa: 'sf2/sf2.webp',
   desc: 'Workstation para teclado ao vivo no Windows e no Android, grátis e de código aberto: timbres SF2 em camadas, pads, sintetizador de leads, efeitos e cenas. Programa próprio, VST3 e AU.',
-  secoes: [['recursos', 'Recursos'], ['perguntas', 'Perguntas'], ['baixar', 'Baixar']],
+  secoes: [['recursos', 'Recursos'], ['perguntas', 'Perguntas'], ['sugestoes', 'Sugestões'], ['baixar', 'Baixar']],
   corpo: `<section class="abre">
 <div class="texto"><h1>Seu teclado ao vivo no computador</h1>
 <div><p>Piano, cordas, pads, leads e bateria numa tela feita para o palco. Funciona sozinho ou como plugin no seu DAW.</p>
@@ -93,7 +103,7 @@ const mac = 'macOS 11 ou mais novo (13.4 para a IA)'
 pagina({
   id: 'trakvion', titulo: 'Trakvion: playback multitrack para tocar ao vivo', icone: 'trakvion/icone.png', capa: 'trakvion/1-toque-ao-vivo.webp',
   desc: 'Click, guia e todas as faixas da música sincronizadas, com mixer, seções, setlist e pedal MIDI. Grátis e de código aberto.',
-  secoes: [['recursos', 'Recursos'], ['perguntas', 'Perguntas'], ['baixar', 'Baixar grátis']],
+  secoes: [['recursos', 'Recursos'], ['perguntas', 'Perguntas'], ['sugestoes', 'Sugestões'], ['baixar', 'Baixar grátis']],
   corpo: `<section class="abre">
 <div class="texto"><h1>A banda inteira tocando com você</h1>
 <div><p>O Trakvion toca click, guia e todas as faixas da música em sincronia, no culto, no show ou no ensaio.</p>
@@ -144,7 +154,7 @@ const nomeDe = id => pedais.find(p => p.id === id).nome
 pagina({
   id: 'pedaleira', titulo: 'Pedaleira: efeitos para guitarra, baixo e violão', icone: 'pedaleira/icone.png', capa: 'pedaleira/crunch.webp',
   desc: `${pedais.length} pedais, amplificadores, afinador, looper e bateria para guitarra, baixo e violão. Programa, VST3 e Android, grátis e de código aberto.`,
-  secoes: [['recursos', 'Recursos'], ['pedais', 'Pedais'], ['perguntas', 'Perguntas'], ['baixar', 'Baixar']],
+  secoes: [['recursos', 'Recursos'], ['pedais', 'Pedais'], ['perguntas', 'Perguntas'], ['sugestoes', 'Sugestões'], ['baixar', 'Baixar']],
   corpo: `<section class="abre">
 <div class="texto"><h1>${pedais.length} pedais e um cabo só</h1>
 <div><p>Uma pedaleira completa para guitarra, baixo e violão, no computador, no celular ou dentro do seu DAW. Grátis e de código aberto.</p>
