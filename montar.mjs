@@ -86,10 +86,11 @@ ${recursos([
 <div><div class="linhas">
 ${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa e VST3. 42 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
 ${linha('Android', 'Android 8.0 ou mais novo. 49 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
-${linha('Mac', 'macOS 11 ou mais novo, Intel e Apple Silicon. Programa, VST3 e AU', '<em>Em breve</em>')}
+${linha('Mac', 'Versão em teste. macOS 11 ou mais novo, Intel e Apple Silicon. Programa, VST3 e AU. 133 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
 </div></div></div></section>
 ${faq([
   ['Como instalo no Android?', 'Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.'],
+  ['Como instalo no Mac?', 'Feche o DAW, clique no arquivo .pkg com o botão direito e escolha Abrir. No macOS 15 ou mais novo, tente abrir e depois vá em Ajustes do Sistema, Privacidade e Segurança, Abrir Mesmo Assim. Em Personalizar, você escolhe entre o programa, o VST3 e o AU.'],
   ['Funciona em quais DAWs?', 'Como VST3: REAPER, Ableton Live 11 ou mais novo, FL Studio, Cubase, Studio One, Bitwig e outros. No Mac também como AU, no Logic Pro e no GarageBand. E há o programa próprio, sem DAW nenhum.'],
   ['Como conecto um teclado Bluetooth?', 'No programa: Opções, Teclado MIDI, Bluetooth, buscar e conectar. No plugin dentro do DAW, conecte pelo sistema e escolha o teclado como entrada MIDI da trilha.'],
   ['O Windows ou o Mac avisa que o programa é desconhecido. E agora?', 'No Windows, clique em Mais informações e depois em Executar assim mesmo. No Mac, clique com o botão direito no arquivo e escolha Abrir.'],
