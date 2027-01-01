@@ -176,7 +176,7 @@ ${recursos([
 <div class="filtros" id="filtros" role="group" aria-label="Filtrar pedais"><button type="button" data-c="" aria-pressed="true">Todos</button>${ordem.map(c => `<button type="button" data-c="${c}" aria-pressed="false">${cats[c]}</button>`).join('')}</div>
 <ul class="pedais" id="lista">${pedais.map(p => `<li data-c="${p.c}"><img src="img/pedaleira/pedais/${p.id}.webp" alt="" width="300" height="442" loading="lazy"><b>${p.nome}</b><span>${p.d}</span></li>`).join('')}</ul>
 </div></section>
-<section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar grátis</h2><p class="nota">Versão 0.1.0, em teste e de código aberto. O app abre no mudo: comece com o volume baixo.</p></div>
+<section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar grátis</h2><p class="nota">Versão 0.2.0 para Windows e Android, 0.1.0 para Mac e iPhone. Em teste e de código aberto. O app abre no mudo: comece com o volume baixo.</p></div>
 <div><div class="linhas">
 ${linha('Mac', 'Intel ou Apple Silicon (M1 ou mais novo), macOS 12 ou mais novo. Versão em teste, sem plugin. 8 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
 ${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa e plugin VST3 no mesmo arquivo. 9 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
@@ -186,7 +186,7 @@ ${linha('iPhone', 'iOS 15 ou mais novo. Versão em teste, fora da App Store: ins
 ${faq([
   ['Como instalo no Android?', 'Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.'],
   ['Preciso de uma interface de áudio?', 'Sim, para ligar o instrumento com qualidade. No Windows, use o driver ASIO da interface, se ela tiver. No celular, use uma interface USB e fone de ouvido.'],
-  ['Tem atraso no som?', 'Depende do aparelho e da interface. No computador, um driver ASIO costuma dar o menor atraso. Em alguns celulares o atraso é alto demais para tocar ao vivo.'],
+  ['Tem atraso no som?', 'Depende do aparelho e da interface. No computador, um driver ASIO costuma dar o menor atraso. No Android, ligue a opção USB direto em Config: o app conversa direto com a interface, sem passar pelo áudio do celular, e o atraso cai bastante. Testado com a Joyo Momix; funciona com interfaces USB Audio 1.0 em 48 kHz. Se a sua não for compatível, o app continua no modo normal.'],
   ['Abri o app e não sai som. O que faço?', 'O app abre no mudo, para proteger seus ouvidos. Comece com o volume baixo e clique em MUDO para liberar o som.'],
   ['Como instalo no Mac?', 'Abra o .dmg e arraste a Pedaleira para Aplicativos. Na primeira vez, clique com o botão direito no app e escolha Abrir. No macOS 15 ou mais novo, tente abrir e depois vá em Ajustes do Sistema, Privacidade e Segurança, Abrir Mesmo Assim. Permita o microfone: é a entrada do instrumento.'],
   ['Como instalo no iPhone?', 'Ela não está na App Store. No computador, instale o <a href="https://sideloadly.io">Sideloadly</a>, ligue o iPhone no cabo, arraste o arquivo .ipa, coloque o seu Apple ID e clique em Start. Depois, no iPhone, vá em Ajustes, Geral, VPN e Gerenciamento de Dispositivo e toque em Confiar. Se ele pedir, ligue o Modo de Desenvolvedor em Ajustes, Privacidade e Segurança. Com Apple ID gratuito, é preciso instalar de novo a cada 7 dias.'],
