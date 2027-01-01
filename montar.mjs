@@ -181,6 +181,7 @@ ${recursos([
 ${linha('Mac', 'Intel ou Apple Silicon (M1 ou mais novo), macOS 12 ou mais novo. Versão em teste, sem plugin. 8 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
 ${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa e plugin VST3 no mesmo arquivo. 9 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
 ${linha('Android', 'Android 8.0 ou mais novo, 64 bits, com interface de áudio USB. 17 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
+${linha('iPhone', 'iOS 15 ou mais novo. Versão em teste, fora da App Store: instala pelo computador com o seu Apple ID. 3 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
 </div></div></div></section>
 ${faq([
   ['Como instalo no Android?', 'Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.'],
@@ -188,7 +189,7 @@ ${faq([
   ['Tem atraso no som?', 'Depende do aparelho e da interface. No computador, um driver ASIO costuma dar o menor atraso. Em alguns celulares o atraso é alto demais para tocar ao vivo.'],
   ['Abri o app e não sai som. O que faço?', 'O app abre no mudo, para proteger seus ouvidos. Comece com o volume baixo e clique em MUDO para liberar o som.'],
   ['Como instalo no Mac?', 'Abra o .dmg e arraste a Pedaleira para Aplicativos. Na primeira vez, clique com o botão direito no app e escolha Abrir. No macOS 15 ou mais novo, tente abrir e depois vá em Ajustes do Sistema, Privacidade e Segurança, Abrir Mesmo Assim. Permita o microfone: é a entrada do instrumento.'],
-  ['Vai ter versão para iPhone?', 'Já foi compilada e está em teste. Ainda não tem download.'],
+  ['Como instalo no iPhone?', 'Ela não está na App Store. No computador, instale o <a href="https://sideloadly.io">Sideloadly</a>, ligue o iPhone no cabo, arraste o arquivo .ipa, coloque o seu Apple ID e clique em Start. Depois, no iPhone, vá em Ajustes, Geral, VPN e Gerenciamento de Dispositivo e toque em Confiar. Se ele pedir, ligue o Modo de Desenvolvedor em Ajustes, Privacidade e Segurança. Com Apple ID gratuito, é preciso instalar de novo a cada 7 dias.'],
   ['Posso ajudar?', `Pode. Abra uma issue ou mande um pull request no <a href="${gh}/pedaleira">GitHub</a>.`],
 ])}`,
   script: '<script src="pedais.js"></script>',
