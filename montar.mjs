@@ -178,6 +178,7 @@ ${recursos([
 </div></section>
 <section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar grátis</h2><p class="nota">Versão 0.1.0, em teste e de código aberto. O app abre no mudo: comece com o volume baixo.</p></div>
 <div><div class="linhas">
+${linha('Mac', 'Intel ou Apple Silicon (M1 ou mais novo), macOS 12 ou mais novo. Versão em teste, sem plugin. 8 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
 ${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa e plugin VST3 no mesmo arquivo. 9 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
 ${linha('Android', 'Android 8.0 ou mais novo, 64 bits, com interface de áudio USB. 17 MB', `<a class="bt cheio" href="${gh}/downloads#pedaleira">Baixar no GitHub</a>`)}
 </div></div></div></section>
@@ -186,7 +187,8 @@ ${faq([
   ['Preciso de uma interface de áudio?', 'Sim, para ligar o instrumento com qualidade. No Windows, use o driver ASIO da interface, se ela tiver. No celular, use uma interface USB e fone de ouvido.'],
   ['Tem atraso no som?', 'Depende do aparelho e da interface. No computador, um driver ASIO costuma dar o menor atraso. Em alguns celulares o atraso é alto demais para tocar ao vivo.'],
   ['Abri o app e não sai som. O que faço?', 'O app abre no mudo, para proteger seus ouvidos. Comece com o volume baixo e clique em MUDO para liberar o som.'],
-  ['Vai ter versão para iPhone?', 'O projeto já está preparado, mas ainda não foi compilado nem testado.'],
+  ['Como instalo no Mac?', 'Abra o .dmg e arraste a Pedaleira para Aplicativos. Na primeira vez, clique com o botão direito no app e escolha Abrir. No macOS 15 ou mais novo, tente abrir e depois vá em Ajustes do Sistema, Privacidade e Segurança, Abrir Mesmo Assim. Permita o microfone: é a entrada do instrumento.'],
+  ['Vai ter versão para iPhone?', 'Já foi compilada e está em teste. Ainda não tem download.'],
   ['Posso ajudar?', `Pode. Abra uma issue ou mande um pull request no <a href="${gh}/pedaleira">GitHub</a>.`],
 ])}`,
   script: '<script src="pedais.js"></script>',
