@@ -131,7 +131,7 @@ ${recursos([
   [foto('trakvion/7-pedal-midi', 'Configuração do pedal MIDI'), 'Comande com o pé', 'Um pedal MIDI, por cabo ou Bluetooth, controla tudo sem tirar as mãos do instrumento.', ['Tocar, pausar e trocar de música', 'Saltar de parte e mudar o tom']],
 ])}
 </div></section>
-<section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar grátis</h2><p class="nota">Versão 1.0.1, de código aberto. Na primeira vez no Mac, clique com o botão direito no app e escolha Abrir.</p></div>
+<section class="faixa cor" id="baixar"><div class="baixar"><div><h2>Baixar grátis</h2><p class="nota">Versão 1.0.2 para Windows e Android e 1.0.1 para Mac, de código aberto. Na primeira vez no Mac, clique com o botão direito no app e escolha Abrir.</p></div>
 <div><div class="linhas">
 ${linha('Mac com Apple Silicon', `M1 ou mais novo. ${mac}. 254 MB`, `<a class="bt cheio" href="${gh}/downloads#trakvion">Baixar no GitHub</a>`)}
 ${linha('Mac com Intel', `Versão em teste. ${mac}. 257 MB`, `<a class="bt cheio" href="${gh}/downloads#trakvion">Baixar no GitHub</a>`)}
@@ -141,6 +141,7 @@ ${linha('Android', 'Versão em teste. Android 8.0 ou mais novo. 287 MB', `<a cla
 ${faq([
   ['Como instalo no Android?', 'Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.'],
   ['O Windows avisa que o programa é desconhecido. E agora?', 'Clique em Mais informações e depois em Executar assim mesmo.'],
+  ['Tem manual?', 'Sim, dentro do app: toque no botão ? no canto de cima, escolha um assunto e o app mostra cada parte na tela, com uma música de exemplo. Está no Windows e no Android a partir da 1.0.2. No Mac ainda não tem.'],
   ['Precisa de internet?', 'Não. Tudo roda no próprio aparelho, inclusive a IA.'],
   ['O que a IA faz?', 'Separa a música em bateria, baixo, vozes e outros, e analisa BPM, compasso e partes. Você revisa antes de aplicar. No Mac, precisa do macOS 13.4 ou mais novo.'],
   ['Como funciona a leitura da voz guia?', 'Se a sua multitrack tem uma faixa que anuncia as partes, o Trakvion ouve essa faixa e sugere as seções. Você confere e aplica com um clique.'],
