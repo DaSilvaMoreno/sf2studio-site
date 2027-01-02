@@ -87,10 +87,13 @@ ${recursos([
 ${linha('Windows', 'Windows 10 ou 11, 64 bits. Programa e VST3. 42 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
 ${linha('Android', 'Android 8.0 ou mais novo. 49 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
 ${linha('Mac', 'Versão em teste. macOS 11 ou mais novo, Intel e Apple Silicon. Programa, VST3 e AU. 133 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
+${linha('iPhone', 'iOS 15 ou mais novo. Versão em teste, fora da App Store: instala pelo computador com o seu Apple ID. 40 MB', `<a class="bt cheio" href="${gh}/downloads#sf2-studio-workstation">Baixar no GitHub</a>`)}
 </div></div></div></section>
 ${faq([
   ['Como instalo no Android?', 'Baixe o arquivo .apk no celular ou tablet e abra. O Android vai pedir permissão para instalar apps do navegador: libere e continue.'],
   ['Como instalo no Mac?', 'Feche o DAW, clique no arquivo .pkg com o botão direito e escolha Abrir. No macOS 15 ou mais novo, tente abrir e depois vá em Ajustes do Sistema, Privacidade e Segurança, Abrir Mesmo Assim. Em Personalizar, você escolhe entre o programa, o VST3 e o AU.'],
+  ['Como instalo no iPhone?', 'Ele não está na App Store. No computador, instale o <a href="https://sideloadly.io">Sideloadly</a>, ligue o iPhone no cabo, arraste o arquivo .ipa, coloque o seu Apple ID e clique em Start. Depois, no iPhone, vá em Ajustes, Geral, VPN e Gerenciamento de Dispositivo e toque em Confiar. Se ele pedir, ligue o Modo de Desenvolvedor em Ajustes, Privacidade e Segurança. Com Apple ID gratuito, é preciso instalar de novo a cada 7 dias.'],
+  ['Tem manual?', 'Sim, dentro do app, no Mac e no iPhone: toque no botão ? da barra lateral, escolha um assunto e o app mostra cada parte na tela. Está em português, inglês e espanhol. No Windows e no Android ainda não tem.'],
   ['Funciona em quais DAWs?', 'Como VST3: REAPER, Ableton Live 11 ou mais novo, FL Studio, Cubase, Studio One, Bitwig e outros. No Mac também como AU, no Logic Pro e no GarageBand. E há o programa próprio, sem DAW nenhum.'],
   ['Como conecto um teclado Bluetooth?', 'No programa: Opções, Teclado MIDI, Bluetooth, buscar e conectar. No plugin dentro do DAW, conecte pelo sistema e escolha o teclado como entrada MIDI da trilha.'],
   ['O Windows ou o Mac avisa que o programa é desconhecido. E agora?', 'No Windows, clique em Mais informações e depois em Executar assim mesmo. No Mac, clique com o botão direito no arquivo e escolha Abrir.'],
